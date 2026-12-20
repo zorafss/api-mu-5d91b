@@ -7,8 +7,8 @@ import { useSesi } from '@/inti/sesi';
 import { t } from '@/inti/teks';
 import { Logo } from './Logo';
 
-/** Halaman formulir tanpa kaki agar fokus. */
-const TANPA_KAKI = ['/masuk', '/daftar', '/lupa-sandi', '/atur-sandi', '/verifikasi'];
+/** Halaman formulir & ruang chat penuh tanpa kaki agar fokus. */
+const TANPA_KAKI = ['/masuk', '/daftar', '/lupa-sandi', '/atur-sandi', '/verifikasi', '/dasbor/chat'];
 
 export function Kaki() {
   const { store } = useSesi();
