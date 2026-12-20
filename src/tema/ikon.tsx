@@ -6,8 +6,16 @@ const PETA = {
   tutup: '<path d="M18 6 6 18M6 6l12 12"/>',
   panah: '<path d="M5 12h14M13 6l6 6-6 6"/>',
   panah_kiri: '<path d="M19 12H5M11 18l-6-6 6-6"/>',
+  panah_atas: '<path d="M12 19V5M5 12l7-7 7 7"/>',
+  panah_bawah: '<path d="M12 5v14M19 12l-7 7-7-7"/>',
   turun: '<path d="m6 9 6 6 6-6"/>',
   tambah: '<path d="M12 5v14M5 12h14"/>',
+  lainnya:
+    '<circle cx="5" cy="12" r="1.6" style="fill:currentColor;stroke:none"/><circle cx="12" cy="12" r="1.6" style="fill:currentColor;stroke:none"/><circle cx="19" cy="12" r="1.6" style="fill:currentColor;stroke:none"/>',
+  klip: '<path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/>',
+  file: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/>',
+  pengaturan:
+    '<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',
   lapis: '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/>',
   dompet:
     '<path d="M19 7V5a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h14a1 1 0 0 1 1 1v3h-3a2 2 0 0 0 0 4h3v3a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V6"/><path d="M20 12v4"/>',
